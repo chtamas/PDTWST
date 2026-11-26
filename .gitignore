@@ -1,0 +1,46 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+Debug/
+Release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Oracle adatbazis
+dbconfig.json
+Wallet*/
+*.sso
+*.p12
+*.pfx
+*.pem
+*.key
+*.jks
+
+# Kornyezeti valtozok
+.env
+.env.*
+
+# Naplofajlok
+*.log
+
+# Ideiglenes fajlok
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Alkalmazas leallitasa
+close.txt
