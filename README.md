@@ -75,15 +75,15 @@ ezért a demonstrációs változatban nem érhetők el.
 
 ## Tesztfelhasználók és jogosultságok
 
-| Felhasználó - Jogosultság
-
-| demo01-től demo12-ig - Könyvelő
-| demo13-tól demo15-ig - Teamkoordinátor
-| demo16 - Vezető
-| demo17 - Adminisztrátor
-| demo18 - Számítások
-| demo19 - Komponenskezelés
-| demo20 - Könyvelő és komponenskezelés
+| Felhasználó | Jogosultság |
+|---|---|
+| demo01-től demo12-ig | Könyvelő |
+| demo13-tól demo15-ig | Teamkoordinátor |
+| demo16 | Vezető |
+| demo17 | Adminisztrátor |
+| demo18 | Számítások |
+| demo19 | Komponenskezelés |
+| demo20 | Könyvelő és komponenskezelés |
 
 A különböző jogosultsági szintek kipróbálásához módosítsa
 a Global.userName változó értékét, majd indítsa újra
