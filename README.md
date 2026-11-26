@@ -41,28 +41,32 @@ ezért a demonstrációs változatban nem érhetők el.
 
 6. A konfigurációs fájlban keresse meg a WalletPath mezőt,
    majd módosítsa annak értékét az Oracle Wallet mappa
-   aktuális elérési útjára.
+   teljes elérési útjára.
 
    Példa:
 
    "WalletPath": "C:\\Oracle\\Wallet"
 
+   Az elérési út közvetlenül arra a mappára mutasson,
+   amelyben a tnsnames.ora, sqlnet.ora, cwallet.sso
+   és ewallet.p12 fájlok találhatók.
+
    Az elérési út megadásakor dupla fordított perjelet
    használjon. A konfigurációs fájl többi értékét
    ne módosítsa.
-
-7. A Ctrl + S billentyűkombinációval mentse el a módosításokat,
+   
+8. A Ctrl + S billentyűkombinációval mentse el a módosításokat,
    majd zárja be a Jegyzettömböt.
 
-8. Nyissa meg a PDTWST.sln fájlt Visual Studio 2022
+9. Nyissa meg a PDTWST.sln fájlt Visual Studio 2022
    fejlesztőkörnyezetben, majd várja meg a szükséges
    NuGet-csomagok automatikus visszaállítását.
 
-9. A Solution Explorer ablakban keresse meg a Form1.cs fájlt.
+10. A Solution Explorer ablakban keresse meg a Form1.cs fájlt.
    Kattintson rá jobb egérgombbal, majd válassza a View Code
    lehetőséget.
 
-10. Keresse meg a Global.userName változó értékadását.
+11. Keresse meg a Global.userName változó értékadását.
     Az érték módosításával választhatja ki a tesztelni
     kívánt felhasználót.
 
@@ -70,7 +74,7 @@ ezért a demonstrációs változatban nem érhetők el.
 
     Global.userName = "demo01";
 
-11. Mentse el a módosításokat a Ctrl + S billentyűkombinációval,
+12. Mentse el a módosításokat a Ctrl + S billentyűkombinációval,
     majd az F5 billentyű megnyomásával indítsa el az alkalmazást.
 
 ## Tesztfelhasználók és jogosultságok
