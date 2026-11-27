@@ -19,33 +19,48 @@ ezért a demonstrációs változatban nem érhetők el.
 - .NET 8 SDK
 - .NET desktop development összetevő
 - Aktív internetkapcsolat
-- Külön mellékelt dbconfig.json konfigurációs fájl
-- Külön mellékelt Oracle Wallet mappa
+- WinRAR vagy 7-Zip alkalmazás
+- A PDTWST_Database.rar állomány kicsomagolásához szükséges jelszó
 
 ## Futtatás
 
 1. A GitHub repository oldalán kattintson a zöld Code gombra,
    majd válassza a Download ZIP lehetőséget.
 
-2. Csomagolja ki a letöltött ZIP fájlt egy tetszőleges mappába.
+2. Kattintson jobb egérgombbal a letöltött ZIP fájlra,
+   majd válassza a Tulajdonságok lehetőséget. Amennyiben
+   megjelenik a Tiltás feloldása (Unblock) opció,
+   jelölje be, majd kattintson az Alkalmaz és az OK gombra.
 
-3. Másolja a külön mellékelt Oracle Wallet mappát a számítógépe
+3. Csomagolja ki a letöltött ZIP fájlt egy tetszőleges mappába.
+
+4. Keresse meg a projektmappában található
+   PDTWST_Database.rar állományt, majd csomagolja ki
+   WinRAR vagy 7-Zip alkalmazással. A kicsomagoláshoz
+   szükséges jelszót külön biztosítom.
+
+5. Másolja a kicsomagolt Oracle Wallet mappát a számítógépe
    egy tetszőleges könyvtárába.
 
-4. Másolja a külön mellékelt dbconfig.json konfigurációs fájlt
+   Javasolt elérési út:
+
+   C:\Oracle\PDTWST\Wallet
+
+6. Másolja a kicsomagolt dbconfig.json konfigurációs fájlt
    a PDTWST projektmappába, a PDTWST.csproj fájl mellé.
 
-5. Kattintson jobb egérgombbal a dbconfig.json fájlra,
+7. Kattintson jobb egérgombbal a dbconfig.json fájlra,
    válassza a Megnyitás ezzel lehetőséget, majd nyissa meg
    a Jegyzettömb alkalmazással.
 
-6. A konfigurációs fájlban keresse meg a WalletPath mezőt,
-   majd módosítsa annak értékét az Oracle Wallet mappa
-   teljes elérési útjára.
+8. A konfigurációs fájlban keresse meg a WalletPath mezőt,
+   majd ellenőrizze, hogy annak értéke megegyezik-e
+   az Oracle Wallet mappa teljes elérési útjával.
+   Eltérő elérési út esetén módosítsa az értéket.
 
    Példa:
 
-   "WalletPath": "C:\\Oracle\\Wallet"
+   "WalletPath": "C:\\Oracle\\PDTWST\\Wallet"
 
    Az elérési út közvetlenül arra a mappára mutasson,
    amelyben a tnsnames.ora, sqlnet.ora, cwallet.sso
@@ -54,19 +69,19 @@ ezért a demonstrációs változatban nem érhetők el.
    Az elérési út megadásakor dupla fordított perjelet
    használjon. A konfigurációs fájl többi értékét
    ne módosítsa.
-   
-8. A Ctrl + S billentyűkombinációval mentse el a módosításokat,
+
+9. A Ctrl + S billentyűkombinációval mentse el a módosításokat,
    majd zárja be a Jegyzettömböt.
 
-9. Nyissa meg a PDTWST.sln fájlt Visual Studio 2022
-   fejlesztőkörnyezetben, majd várja meg a szükséges
-   NuGet-csomagok automatikus visszaállítását.
+10. Nyissa meg a PDTWST.sln fájlt Visual Studio 2022
+    fejlesztőkörnyezetben, majd várja meg a szükséges
+    NuGet-csomagok automatikus visszaállítását.
 
-10. A Solution Explorer ablakban keresse meg a Form1.cs fájlt.
-   Kattintson rá jobb egérgombbal, majd válassza a View Code
-   lehetőséget.
+11. A Solution Explorer ablakban keresse meg a Form1.cs fájlt.
+    Kattintson rá jobb egérgombbal, majd válassza a View Code
+    lehetőséget.
 
-11. Keresse meg a Global.userName változó értékadását.
+12. Keresse meg a Global.userName változó értékadását.
     Az érték módosításával választhatja ki a tesztelni
     kívánt felhasználót.
 
@@ -74,7 +89,7 @@ ezért a demonstrációs változatban nem érhetők el.
 
     Global.userName = "demo01";
 
-12. Mentse el a módosításokat a Ctrl + S billentyűkombinációval,
+13. Mentse el a módosításokat a Ctrl + S billentyűkombinációval,
     majd az F5 billentyű megnyomásával indítsa el az alkalmazást.
 
 ## Tesztfelhasználók és jogosultságok
@@ -97,7 +112,12 @@ az alkalmazást.
 
 Biztonsági okokból az adatbázis csatlakozási adatait tartalmazó
 dbconfig.json konfigurációs fájl és az Oracle Wallet mappa
-nem része a GitHub repositorynak. Ezek külön kerülnek átadásra.
+kizárólag AES-256 titkosítással és jelszóvédelemmel ellátott
+PDTWST_Database.rar állományban érhető el a privát GitHub
+repositoryban.
+
+A kicsomagoláshoz szükséges jelszó külön kerül átadásra
+a bírálónak.
 
 A demonstrációs adatbázis kizárólag fiktív tesztadatokat
 tartalmaz.
