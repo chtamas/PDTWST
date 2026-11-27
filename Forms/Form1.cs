@@ -56,7 +56,7 @@ namespace PDTWST
                 // demo01–12: 1, demo13–15: 2, demo16: 3, demo17: 8,
                 // demo18: 9, demo19: 10, demo20: 11.
                 // A jogosultságok a felhasználónév átírásával tesztelhetõk.
-                Global.userName = "demo20";
+                Global.userName = "demo01";
 
                 using (OracleConnection con = new OracleConnection(connectionBuilder.ConnectionString))
                 {
@@ -405,40 +405,40 @@ namespace PDTWST
 
         private void pictureBox3_Click(object sender, EventArgs e)
         {
-            string pdfPath = "";
-
             switch (Global.userSec)
             {
                 case "1":
-                    pdfPath = "DOKU\\HelpEdit1.pdf";
-                    break;
-
                 case "2":
-                    pdfPath = "DOKU\\HelpEdit2.pdf";
-                    break;
-
                 case "3":
-                    pdfPath = "DOKU\\HelpEdit3.pdf";
-                    break;
-
-                case "7":
-                    pdfPath = "DOKU\\HelpEdit7.pdf";
-                    break;
-
                 case "8":
                 case "9":
-                    pdfPath = "DOKU\\HelpEdit8.pdf";
+                case "10":
+                case "11":
                     break;
+
+                default:
+                    MessageBox.Show("Ehhez a jogosultsági szinthez nem tartozik súgódokumentum.");
+                    return;
             }
 
-            using (Process process = new Process())
+            string pdfPath = Path.Combine(AppContext.BaseDirectory, "DOKU", $"HelpEdit{Global.userSec}.pdf");
+
+            if (!File.Exists(pdfPath))
             {
-                process.StartInfo = new ProcessStartInfo(pdfPath)
+                MessageBox.Show("A súgódokumentum nem található.");
+                return;
+            }
+
+            try
+            {
+                Process.Start(new ProcessStartInfo(pdfPath)
                 {
                     UseShellExecute = true
-                };
-
-                process.Start();
+                });
+            }
+            catch (Exception)
+            {
+                MessageBox.Show("A súgódokumentum megnyitása sikertelen.");
             }
         }
 
