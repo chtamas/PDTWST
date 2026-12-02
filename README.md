@@ -1,16 +1,10 @@
 # PDTWST | Szakdolgozati demonstrációs alkalmazás
 
-A PDTWST egy C# nyelven, .NET 8 és Windows Forms technológiával
-fejlesztett, Oracle adatbázisra épülő órakönyvelési alkalmazás.
+A PDTWST egy C# nyelven, .NET 8 és Windows Forms technológiával fejlesztett, Oracle adatbázisra épülő órakönyvelési alkalmazás.
 
-A repository az alkalmazás szakdolgozati demonstrációs változatát
-tartalmazza. Az eredeti program vállalati hálózatra és belső
-Oracle adatbázisra készült. A demonstrációs változat Oracle Cloud
-adatbázist és fiktív tesztadatokat használ, így a vállalati
-infrastruktúrától függetlenül is futtatható.
+A repository az alkalmazás szakdolgozati demonstrációs változatát tartalmazza. Az eredeti program vállalati hálózatra és belső Oracle adatbázisra készült. A demonstrációs változat Oracle Cloud adatbázist és fiktív tesztadatokat használ, így a vállalati infrastruktúrától függetlenül is futtatható. A GitHub-tároló nyilvános jellege miatt az adatbázis-kapcsolat létrehozásához szükséges fájlokat jelszóvédelemmel láttam el.
 
-Az SAP és Report modulok nem képezik a saját fejlesztés részét,
-ezért a demonstrációs változatban nem érhetők el.
+Az SAP és Report modulok nem képezik a saját fejlesztésem részét, ezért a demonstrációs változatban nem érhetők el.
 
 ## Futtatási követelmények
 
@@ -113,11 +107,8 @@ az alkalmazást.
 Biztonsági okokból az adatbázis csatlakozási adatait tartalmazó
 dbconfig.json konfigurációs fájl és az Oracle Wallet mappa
 kizárólag AES-256 titkosítással és jelszóvédelemmel ellátott
-PDTWST_Database.rar állományban érhető el a privát GitHub
+PDTWST_Database.rar állományban érhető el a GitHub
 repositoryban.
-
-A kicsomagoláshoz szükséges jelszó külön kerül átadásra
-a bírálónak.
 
 A demonstrációs adatbázis kizárólag fiktív tesztadatokat
 tartalmaz.
