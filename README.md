@@ -30,8 +30,7 @@ Az SAP és Report modulok nem képezik a saját fejlesztésem részét, ezért a
 
 4. Keresse meg a projektmappában található
    PDTWST_Database.rar állományt, majd csomagolja ki
-   WinRAR vagy 7-Zip alkalmazással. A kicsomagoláshoz
-   szükséges jelszót külön biztosítom.
+   WinRAR vagy 7-Zip alkalmazással. Jelszó: PDTWST_7897
 
 5. Másolja a kicsomagolt Oracle Wallet mappát a számítógépe
    egy tetszőleges könyvtárába.
@@ -108,7 +107,7 @@ Biztonsági okokból az adatbázis csatlakozási adatait tartalmazó
 dbconfig.json konfigurációs fájl és az Oracle Wallet mappa
 kizárólag AES-256 titkosítással és jelszóvédelemmel ellátott
 PDTWST_Database.rar állományban érhető el a GitHub
-repositoryban.
+repositoryban. Jelszó: PDTWST_7897
 
 A demonstrációs adatbázis kizárólag fiktív tesztadatokat
 tartalmaz.
